@@ -1,6 +1,6 @@
 # Pembuatan Database Perpustakaan
 
-**Nama:** [Candra Sya'bana Putra Gunadi]  
+**Nama:** [M. Risqi Agung Pratama]  
 **NIM:** [60324042]  
 **Mata Kuliah/Kelas:** Pemrograman WEB-II / A
 
@@ -127,4 +127,4 @@
  
 ### 6o. Tabel Transaksi
 ![Tabel Transaksi](Tugas_Pertemuan_6/Desain_Lengkap_Database/table_transaksi.png)
- 
+
