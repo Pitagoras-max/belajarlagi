@@ -128,3 +128,5 @@
 ### 6o. Tabel Transaksi
 ![Tabel Transaksi](Tugas_Pertemuan_6/Desain_Lengkap_Database/table_transaksi.png)
 
+ hai
+ 
